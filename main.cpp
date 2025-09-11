@@ -43,3 +43,88 @@ using namespace std;
 
 
 /*Problem 4*/
+// int main() {
+//     int a = 189;
+//     char b = 'B';
+//
+//     float float_number1 = a / 3.0;
+//     int decimal_value = (int)b;
+//     float float_number2 = (a + b) / 5.0;
+//     char charecter = b + (10 * a - 1);
+//
+//     cout << float_number1 << " " << decimal_value << " " << float_number2 << " " << charecter << endl;
+//
+//     return 0;
+// }
+
+/*Problem 5*/
+// int main() {
+//     int a = 12;
+//     int b = 38;
+//
+//     int sum = a + b;
+//     int product = a * b;
+//
+//     cout << "Sum=" << sum << endl;
+//     cout << "Product=" << product << endl;
+//
+//     return 0;
+// }
+
+
+/*Problem 6*/
+// int main() {
+//     int a, b;
+//     cin >> a >> b;
+//
+//     int sum = a + b;
+//     cout << "Sum: " << a << " + " << b << " = " << sum << endl;
+//
+//     return 0;
+// }
+
+/*Problem 7*/
+// int main() {
+//     double x, y;
+//     cin >> x >> y;
+//
+//     double t = (3 * (x * x + 3)) / (y / 4.0 + 3);
+//     cout << "t=" << t << endl;
+//
+//     return 0;
+// }
+
+
+/*Problem 8*/
+// int main() {
+//     double d;
+//     cin >> d;
+//
+//     double area = 3.14159 * d * d;
+//     cout << "Area: " << area << endl;
+//
+//     return 0;
+// }
+
+/*Problem 9*/
+// int main() {
+//     double v0, v1, t;
+//     cin >> v0 >> v1 >> t;
+//
+//     double a = (v1 - v0) / t;
+//     cout << a << endl;
+//
+//     return 0;
+// }
+
+
+/*Problem 10*/
+int main() {
+    double distance, mpg, price;
+    cin >> distance >> mpg >> price;
+
+    double cost = (distance / mpg) * price;
+    cout << "The cost of driving is $" << cost << endl;
+
+    return 0;
+}
