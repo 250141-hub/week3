@@ -119,12 +119,168 @@ using namespace std;
 
 
 /*Problem 10*/
-int main() {
-    double distance, mpg, price;
-    cin >> distance >> mpg >> price;
+// int main() {
+//     double distance, mpg, price;
+//     cin >> distance >> mpg >> price;
+//
+//     double cost = (distance / mpg) * price;
+//     cout << "The cost of driving is $" << cost << endl;
+//
+//     return 0;
+// }
 
-    double cost = (distance / mpg) * price;
-    cout << "The cost of driving is $" << cost << endl;
+/*Problem 11*/
+// int main() {
+//     double a = 1.13e3;
+//     double b=411e-4;
+//
+//     cout << a<< " " << b << endl;
+//     return 0;
+// }
 
-    return 0;
-}
+/*Problem 12*/
+// int main() {
+//     int student=241;
+//
+//     int first_group = student/11;
+//     int last_group = student%11;
+//
+//     cout<<"First group:"<<first_group<<endl;
+//     cout<<"Last group:"<<last_group<<endl;
+//     return 0;
+// }
+
+/*Problem 13*/
+// int main() {
+//     double side;
+//     cin >> side;
+//
+//     double area = ((3*1.73)/2)*side*side;
+//     cout <<"The area of the hexagon is "<< area << endl;
+//     return 0;
+// }
+
+/*Problem 14*/
+// int main() {
+//     int num;
+//     cin >> num;
+//
+//     num = num+1;
+//     num=num*3;
+//     num=num-14;
+//     num=num/4;
+//     num=num-1;
+//     num=num%9;
+//     cout << num << endl;
+//
+//     return 0;
+// }
+
+/*Problem 15*/
+// int main() {
+//     char charecter='A';
+//     char h=(int)charecter + 7;
+//     char e=(int)charecter + 4;
+//     char l=(int)charecter + 11;
+//     char o=(int)charecter + 14;
+//     char undov=(int)charecter - 32;
+//
+//     cout<<h<<e<<l<<l<<o<<undov<<endl;
+//     return 0;
+// }
+
+
+/*Problem 16*/
+// int main() {
+//     float x = 17, y = 1;
+//     float z = (x + (x+y)) / ((y + y + y) * (y + y));
+//
+//     cout << z <<endl;
+//     return 0;
+// }
+
+
+/*Problem 17*/
+// int main() {
+//     int a, b;
+//     cin >> a >> b;
+//
+//     if (a == b)
+//         cout << 1;
+//     else
+//         cout << 0;
+//
+//     return 0;
+// }
+
+/*Problem 18*/
+// int main() {
+//     int a, b;
+//     cin >> a >> b;
+//
+//     if ((a<140) & (a<b))
+//         cout << 1;
+//     else
+//         cout << 0;
+//     return 0;
+// }
+
+/*Problem 19*/
+// int main() {
+//     int a, b, c;
+//     cin >> a >> b >> c;
+//
+//     if (a>b && a>c)
+//         cout << 1;
+//     else
+//         cout << 0;
+//     return 0;
+// }
+
+/*Problem 20*/
+// int main() {
+//     int a, b, c, d, e;
+//     cin >> a >> b >> c >> d >> e;
+//
+//     if (a>=0 | b>=0 | c>=0 | d>=0 | e>=0)
+//         cout << 1;
+//     else
+//         cout << 0;
+//     return 0;
+// }
+
+/*Problem 21*/
+// int main() {
+//     int a, b;
+//     cin >> a >> b;
+//
+//     if ((a+b)>30 && (a*b)>30)
+//         cout << 1;
+//     else
+//         cout << 0;
+//
+//     if ((a+(b-10))>30 || (a*(b-10))>30)
+//         cout << 1;
+//     else
+//         cout << 0;
+//
+//     if (a>30 || b>30)
+//         cout << 1;
+//     else
+//         cout << 0;
+//
+//     return 0;
+// }
+
+/*Problem 22*/
+// int main() {
+//     double sardor, mike;
+//     cin >> sardor >> mike;
+//
+//     mike = mike * 30.48;
+//     if (mike>sardor)
+//         cout << 1;
+//     else
+//         cout << 0;
+//     return 0;
+// }
